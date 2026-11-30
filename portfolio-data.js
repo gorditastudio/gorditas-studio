@@ -51,7 +51,7 @@ window.PORTFOLIO_COLLECTIONS = {
     {
       "id": "item-2",
       "title": "‘Omen’ Coffee Table",
-      "material": "Steele, Glass Top 40ft W, 23.5ft H, 21ft D",
+      "material": "Steele, Glass Top 40in W, 23.5in H, 21in D",
       "image": "assets/portfolio/metalwork-2.webp",
       "alt": "‘Omen’ Coffee Table",
       "width": 1370,
@@ -69,7 +69,7 @@ window.PORTFOLIO_COLLECTIONS = {
     {
       "id": "item-4",
       "title": "Side Table",
-      "material": "Steel, Glass Top 15ft W, 15ft H, 30ft D",
+      "material": "Steel, Glass Top 15in W, 15in H, 30in D",
       "image": "assets/portfolio/metalwork-4.webp",
       "alt": "Side Table",
       "width": 901,
