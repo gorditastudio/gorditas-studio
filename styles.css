@@ -96,8 +96,7 @@ html.menu-open{overflow:hidden}#navigation{position:fixed;inset:0;width:100%;max
 .about-copy p { font: 18px/1.5 'Courier Prime', monospace; max-width: 52ch; }
 .about-copy section + section { margin-top: 48px; }
 .about-copy a { color: inherit; overflow-wrap: anywhere; }
-.portrait-frame { min-width: 0; }
-.portrait-strip { display: block; width: min(100%, 320px); height: auto; margin-inline: auto; }
+.portrait-strip { width: min(100%, 320px); height: auto; justify-self: center; }
 @media (max-width: 960px) {
   .about-page { padding-inline: clamp(20px, 8vw, 100px); }
 }
@@ -106,23 +105,26 @@ html.menu-open{overflow:hidden}#navigation{position:fixed;inset:0;width:100%;max
   .tape-left { bottom: -20%; }
 }
 
-/* Keep the complete portrait in the layout so its height follows its width. */
+/* The desktop portrait runs from the header through the footer, as in the mockup. */
 @media (min-width: 701px) {
   .about-layout { position: relative; }
   .about-layout .about-page {
-    grid-template-columns: 43% minmax(0, 1fr);
-    gap: 0;
+    display: block;
+    min-height: calc(115.11vw - clamp(90px, 8.2vw, 170px) - 100vw * 384 / 1728);
   }
-  .about-copy { position: relative; z-index: 2; }
+  .about-copy { position: relative; z-index: 2; width: 43%; }
   .portrait-frame {
-    position: relative;
-    width: 39vw;
-    max-width: 100%;
-    margin-top: calc(-120px - clamp(90px, 8.2vw, 170px) - 1.5vw);
+    position: absolute;
+    inset: 0 0 auto;
     pointer-events: none;
     z-index: 1;
   }
-  .portrait-strip { width: 100%; }
+  .portrait-strip {
+    position: relative;
+    left: 43.6%;
+    top: -1.5vw;
+    width: 39%;
+  }
   .about-layout .collection-header {
     z-index: 2;
     background: none;
